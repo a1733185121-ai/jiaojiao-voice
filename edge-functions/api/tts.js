@@ -73,11 +73,12 @@ export default async function onRequest(context) {
           "Content-Type": "application/json",
           "X-Api-Key": apiKey,
           "X-Api-Resource-Id": "seed-tts-2.0",
+          "X-Api-App-Key": "aGjiRDfUWi",
           "X-Api-Request-Id": crypto.randomUUID(),
+          Connection: "keep-alive",
         },
         body: JSON.stringify({
           user: { uid: "jiaojiao-voice" },
-          namespace: "BidirectionalTTS",
           req_params: {
             text,
             speaker: profile.speaker,
